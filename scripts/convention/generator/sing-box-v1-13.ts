@@ -122,7 +122,7 @@ const TUN_INBOUND = {
     ],
     // macOS system HTTP proxy auto-injection — apps respecting system
     // proxy settings (Safari, most Cocoa apps) go to the mixed inbound
-    // instead of through TUN. See CLAUDE.md for the full story.
+    // instead of through TUN. See GEMINI.md for the full story.
     platform: {
         http_proxy: {
             enabled: true,

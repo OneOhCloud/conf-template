@@ -1,4 +1,4 @@
-# conf-template — Project Notes for Claude
+# conf-template — Project Notes for Gemini
 
 This repo ships `sing-box` configuration templates over CDN. A small
 generator compiles region-specific intent data into one `.jsonc` per

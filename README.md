@@ -14,7 +14,7 @@ pnpm check             # dry-run: validate only, no writes
 ```
 
 See [`CONVENTIONS.md`](./CONVENTIONS.md) for the operational manual and
-[`CLAUDE.md`](./CLAUDE.md) for the design philosophy.
+[`GEMINI.md`](./GEMINI.md) for the design philosophy.
 
 ## Architecture
 
